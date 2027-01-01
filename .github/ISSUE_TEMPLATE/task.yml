@@ -1,0 +1,27 @@
+name: Task
+description: Work tracked by a Paperclip ticket
+title: "FLU-###: "
+labels: []
+body:
+  - type: input
+    id: paperclip-ticket
+    attributes:
+      label: Paperclip ticket
+      description: The FLU-NNN ticket this work is tracked under.
+      placeholder: "FLU-1234"
+    validations:
+      required: true
+  - type: textarea
+    id: what-and-why
+    attributes:
+      label: What and why
+    validations:
+      required: false
+  - type: textarea
+    id: done-when
+    attributes:
+      label: Done when
+      placeholder: |
+        - [ ]
+    validations:
+      required: false
